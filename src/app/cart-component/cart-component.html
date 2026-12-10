@@ -1,0 +1,10 @@
+<div class="items">
+  <p><strong>Item Count: </strong>{{ itemCount() }}</p>
+  <p><strong>Item Price: </strong>{{ itemPrice() | currency: 'INR' }}</p>
+  <p><strong>Total Price: </strong>{{ totalPrice() | currency: 'INR' }}</p>
+</div>
+
+<div class="buttons-group">
+  <button (click)="addtoCart()">Add to Card</button>
+  <button (click)="removeItem()">Remove Item</button>
+</div>
